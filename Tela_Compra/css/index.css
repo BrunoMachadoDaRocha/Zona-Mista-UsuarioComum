@@ -1,0 +1,168 @@
+@import url(../../css/global.css);
+@import url(../../css/header.css);
+@import url(../../css/session-below-header.css);
+@import url(shirt-info.css);
+@import url(add-info.css);
+@import url(../../css/footer.css);
+
+/* ===========================
+   RESPONSIVIDADE GERAL
+   =========================== */
+
+/* -------- TABLET (≤ 1024px) -------- */
+@media (max-width: 1024px) {
+
+    /* HEADER */
+    header {
+        flex-wrap: wrap;
+        gap: 1rem;
+        justify-content: center;
+    }
+
+    header .barra-de-pesquisa {
+        width: 60%;
+        order: 3;
+    }
+
+    /* SESSION BELOW HEADER */
+    .session-below-header {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    /* SHIRT INFO */
+    .shirt-info {
+        flex-direction: column;
+        gap: 40px;
+        margin-top: 100px;
+        text-align: center;
+    }
+
+    .shirt-info img {
+        width: 300px;
+    }
+
+    /* ADD INFO */
+    .add-info {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+
+    /* FOOTER */
+    footer {
+        flex-wrap: wrap;
+        text-align: center;
+        gap: 2rem;
+    }
+}
+
+/* -------- MOBILE (≤ 768px) -------- */
+@media (max-width: 768px) {
+
+    /* HEADER */
+    header span,
+    header .icon-fone {
+        display: none;
+    }
+
+    header .barra-de-pesquisa {
+        width: 90%;
+        order: 3;
+        margin-top: 10px;
+    }
+
+    /* SESSION BELOW HEADER */
+    .session-below-header div span {
+        font-size: 12px;
+    }
+
+    /* SHIRT INFO */
+    .shirt-info div h2 {
+        font-size: 20px;
+    }
+    .shirt-info div strong {
+        font-size: 25px;
+    }
+    .shirt-info div span {
+        font-size: 20px;
+    }
+
+    .shirt-info .radio-size label {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+    /* ADD INFO */
+    .add-info div:first-child h2 {
+        font-size: 18px;
+    }
+
+    .add-info div:first-child span {
+        font-size: 14px;
+    }
+
+    .add-info .div-inputs {
+        width: 90%;
+    }
+
+    .add-info .div-inputs input {
+        width: 100%;
+    }
+
+    /* FOOTER */
+    footer section {
+        width: 100%;
+    }
+}
+
+/* -------- MOBILE PEQUENO (≤ 480px) -------- */
+@media (max-width: 480px) {
+
+    /* HEADER */
+    header .logo {
+        width: 40px;
+        height: auto;
+    }
+
+    header .icon-car,
+    header .icon-user {
+        width: 22px;
+    }
+
+    /* SESSION BELOW HEADER */
+    .session-below-header {
+        gap: 0.5rem;
+    }
+
+    .session-below-header div span {
+        font-size: 10px;
+    }
+
+    /* SHIRT INFO */
+    .shirt-info img {
+        width: 250px;
+    }
+
+    /* ADD INFO */
+    .add-info button {
+        width: 80%;
+    }
+
+    /* FOOTER */
+    footer h3 {
+        font-size: 14px;
+    }
+
+    footer li,
+    footer span {
+        font-size: 11px;
+    }
+
+    footer .others {
+        justify-content: center;
+        gap: 1rem;
+    }
+}
